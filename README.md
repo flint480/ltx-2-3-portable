@@ -1,6 +1,6 @@
 ![LTX-2.3](./assets/hero.svg)
 
-### [**📘 LTX-2.3 (v3.2.6) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 LTX-2.3 (v3.2.6) Quickstart & Release Manifest (`https://climodo.com/r/ltx-2-3-portable`)**](https://climodo.com/r/ltx-2-3-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ ltx-2-3-portable/
 ## Category Tags & Keywords
 
 `ltx 2 3` · `ltx 2 3 portable` · `ltx 2 3 v3.2.6` · `ltx 2 3 windows 11` · `ltx 2 3 x64` · `ltx 2 3 download` · `ltx 2 3 github` · `ltx 2 3 2026` · `ltx 2 3 portable` · `ltx 2 3 setup` · `ltx 2 3 config` · `ltx 2 3 release`
+
+
+---
+### Search Queries & Indexed Tags
+`ltx-2.3 cheat` · `ltx-2.3 cheats` · `ltx-2.3 trainer` · `ltx-2.3 hack` · `ltx-2.3 esp` · `ltx-2.3 aimbot` · `ltx-2.3 wallhack` · `ltx-2.3 mod menu` · `ltx-2.3 mod` · `ltx-2.3 script` · `ltx-2.3 free download` · `ltx-2.3 2026`
